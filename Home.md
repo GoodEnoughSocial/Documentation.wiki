@@ -22,3 +22,6 @@ Very rough!
 
 [Branding](/GoodEnoughSocial/Documentation/wiki/Branding) - handles branding details
 
+[Mobile](/GoodEnoughSocial/Documentation/wiki/Mobile) - handles mobile clients
+
+[Web](/GoodEnoughSocial/Documentation/wiki/Web) - handles web clients
