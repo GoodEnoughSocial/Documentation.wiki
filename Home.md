@@ -5,7 +5,17 @@ Very rough!
 [Api gateway](/GoodEnoughSocial/Documentation/wiki/Api-Gateway) - main entry point for all API access. Rate limiting, auth verification, circuit breaking, whatnots
 
 [Auth](/GoodEnoughSocial/Documentation/wiki/Auth) - main Authorization/Authentication code
-[Accounts](/GoodEnoughSocial/Documentation/wiki/Accounts)
-[Timeline](/GoodEnoughSocial/Documentation/wiki/Timeline)
-[Bubbles](/GoodEnoughSocial/Documentation/wiki/Bubbles)
-[Messages](/GoodEnoughSocial/Documentation/wiki/Messages)
+
+[Accounts](/GoodEnoughSocial/Documentation/wiki/Accounts) - handles account details
+
+[Profiles](/GoodEnoughSocial/Documentation/wiki/Profiles) - handles account profile details
+
+[Timeline](/GoodEnoughSocial/Documentation/wiki/Timeline) - handles displaying appropriate content to user
+
+[Bubbles](/GoodEnoughSocial/Documentation/wiki/Bubbles) - handles Bubbles, or groups of accounts, between accounts
+
+[Messages](/GoodEnoughSocial/Documentation/wiki/Messages) - handles sending/receiving messages between accounts
+
+[Relationships](/GoodEnoughSocial/Documentation/wiki/Relationships) - contains relationships between accounts
+
+[Media](/GoodEnoughSocial/Documentation/wiki/Media) - handles various details around media
