@@ -19,3 +19,6 @@ Very rough!
 [Relationships](/GoodEnoughSocial/Documentation/wiki/Relationships) - contains relationships between accounts
 
 [Media](/GoodEnoughSocial/Documentation/wiki/Media) - handles various details around media
+
+[Branding](/GoodEnoughSocial/Documentation/wiki/Branding) - handles branding details
+
