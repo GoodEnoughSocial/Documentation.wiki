@@ -12,7 +12,11 @@ Very rough!
 
 [Timeline](/GoodEnoughSocial/Documentation/wiki/Timeline) - handles displaying appropriate content to user
 
-[Bubbles](/GoodEnoughSocial/Documentation/wiki/Bubbles) - handles Bubbles, or groups of accounts, between accounts
+[Spheres](/GoodEnoughSocial/Documentation/wiki/Spheres) - handles Spheres, or groups of accounts, between accounts
+
+[Health](/GoodEnoughSocial/Documentation/wiki/Health) - handles reporting overall health of the system as a whole
+
+[Administration](/GoodEnoughSocial/Documentation/wiki/Administration) - handles admin functions of the system.
 
 [Messages](/GoodEnoughSocial/Documentation/wiki/Messages) - handles sending/receiving messages between accounts
 
